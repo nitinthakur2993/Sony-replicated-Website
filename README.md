@@ -1,4 +1,4 @@
-# 🎵 Sony Music FAQ Page Clone
+# 🎵 Sony Music Page Clone
 
 A sleek, responsive, and pixel-perfect reproduction of the official Sony Music FAQ layout. This project features custom-styled, interactive accordion dropdowns, responsive grid layouts, and a dedicated sidebar showcase widget—all built using clean, semantic, and modern web standards.
 
